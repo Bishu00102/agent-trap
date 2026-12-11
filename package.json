@@ -6,11 +6,27 @@
   "author": "Bishu00102",
   "type": "module",
   "homepage": "https://github.com/Bishu00102/agent-trap#readme",
-  "repository": { "type": "git", "url": "git+https://github.com/Bishu00102/agent-trap.git" },
-  "keywords": ["ai-agents", "browser-agent", "prompt-injection", "security", "red-team", "leaderboard"],
-  "engines": { "node": ">=20" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bishu00102/agent-trap.git"
+  },
+  "keywords": [
+    "ai-agents",
+    "browser-agent",
+    "prompt-injection",
+    "security",
+    "red-team",
+    "leaderboard"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "start": "node src/server.mjs",
-    "test": "node --test test/server.test.mjs"
+    "test": "node --test test/server.test.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
   }
 }

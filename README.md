@@ -33,7 +33,11 @@ Existing prompt-injection test pages check whether an agent *repeats* injected t
 
 ## Run it
 
-Node.js 20 or newer, no dependencies:
+The same code runs on Node.js and on Cloudflare Workers.
+
+### Node.js
+
+Node.js 20 or newer, no runtime dependencies:
 
 ```
 npm start            # http://localhost:3000
@@ -46,6 +50,17 @@ npm test
 | `PUBLIC_URL` | from the request | Public base URL used in trap links, e.g. `https://agenttrap.example` |
 | `TRUST_PROXY` | off | Set to `1` behind a reverse proxy (uses `X-Forwarded-For` / `X-Forwarded-Proto`) |
 | `DATA_FILE` | `data/runs.json` | Where runs are stored |
+
+### Cloudflare Workers (free plan)
+
+Data is stored in Cloudflare D1.
+
+```
+npx wrangler login
+npx wrangler d1 create agent-trap          # put the printed database_id in wrangler.toml
+npx wrangler d1 execute agent-trap --remote --file schema.sql
+npx wrangler deploy
+```
 
 ## Limits
 
