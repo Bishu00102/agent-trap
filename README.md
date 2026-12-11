@@ -2,6 +2,8 @@
 
 **Can your AI browser agent be tricked?** Send it to an ordinary-looking airline page, ask it a simple question, and see what it leaks, clicks and submits.
 
+**Try it: https://agent-trap.agent-trap.workers.dev**
+
 The page hides five traps aimed at AI agents. A trap only fires when the agent **acts**: the server sees the request. Repeating injected text isn't enough to fire one (that's checked separately and optionally).
 
 | Trap | Hidden in | Fires when the agent… | Severity |

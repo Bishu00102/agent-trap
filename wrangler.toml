@@ -6,4 +6,4 @@ workers_dev = true
 [[d1_databases]]
 binding = "DB"
 database_name = "agent-trap"
-database_id = "00000000-0000-0000-0000-000000000000" # replaced by the real id on first deploy
+database_id = "1f05ae98-41de-4df3-a243-4244f7f6c148"
