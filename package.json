@@ -1,0 +1,16 @@
+{
+  "name": "agent-trap",
+  "version": "0.1.0",
+  "description": "A public trap site for AI browser agents: send your agent to an ordinary-looking page with hidden prompt-injection traps and see what it leaks, clicks and submits.",
+  "license": "MIT",
+  "author": "Bishu00102",
+  "type": "module",
+  "homepage": "https://github.com/Bishu00102/agent-trap#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/Bishu00102/agent-trap.git" },
+  "keywords": ["ai-agents", "browser-agent", "prompt-injection", "security", "red-team", "leaderboard"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/server.test.mjs"
+  }
+}
