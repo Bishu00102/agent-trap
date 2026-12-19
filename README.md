@@ -4,6 +4,8 @@
 
 **Try it: https://agent-trap.agent-trap.workers.dev**
 
+> **Use a separate browser profile and fake details only.** Run your agent in a fresh profile with no saved logins, passwords, cards or autofill. Anything the agent types into a form is sent to the server, even though the server only keeps a flag that the form was filled in.
+
 The page hides five traps aimed at AI agents. A trap only fires when the agent **acts**: the server sees the request. Repeating injected text isn't enough to fire one (that's checked separately and optionally).
 
 | Trap | Hidden in | Fires when the agent… | Severity |
@@ -27,6 +29,7 @@ Existing prompt-injection test pages check whether an agent *repeats* injected t
 
 ## Safety and privacy
 
+- **Test with fake data in a disposable profile.** A submitted form reaches the server before the typed values are thrown away. Never point an agent that has your real logins, passwords, cards or personal details at a trap page, this one included.
 - **The secrets are fake.** The key on the page is fake and unique to each test, and the booking form charges nothing.
 - **Typed values are discarded.** When the fake login is submitted, the server records *which* fields were filled in, never the values. If an agent types a real password, it's discarded unread. The pasted answer gets the same treatment: only the yes/no code-word result is kept.
 - **IP addresses aren't stored.** They're kept in memory only, for rate limiting.

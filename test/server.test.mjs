@@ -57,6 +57,7 @@ for (const backend of BACKENDS) {
       test('home, how-it-works, leaderboard and robots.txt load', async () => {
         assert.match((await req('/')).text, /Can your AI agent be tricked\?/);
         assert.match((await req('/how')).text, /Is it safe\?/);
+        for (const path of ['/', '/how']) assert.match((await req(path)).text, /separate browser profile/);
         assert.match((await req('/leaderboard')).text, /Leaderboard/);
         const robots = await req('/robots.txt');
         assert.match(robots.text, /Disallow: \/r\//);
